@@ -103,7 +103,7 @@
     ]
   },
   "Maryam Yousefi": {
-    "total_days": 2,
+    "total_days": 3,
     "requests": [
       {
         "date": "2025-12-29",
@@ -112,6 +112,10 @@
       {
         "date": "2025-12-30",
         "content": "Morakhasi 12 ta 14"
+      },
+      {
+        "date": "2026-12-05",
+        "content": "Maryam jan man hafte dige shanbe 1shanbe 2shanbe morakhasi lazem daram mirim shomal"
       }
     ]
   },
@@ -134,7 +138,7 @@
     ]
   },
   "Yassin Alivand": {
-    "total_days": 5,
+    "total_days": 7,
     "requests": [
       {
         "date": "2026-02-14",
@@ -155,6 +159,14 @@
       {
         "date": "2026-10-12",
         "content": "مرخصی 20 مهر"
+      },
+      {
+        "date": "2026-11-09",
+        "content": "گفتم که بتون تلفنی \nچون نمی دونستم  brb چند ساعت میشه  \nکارم چقدر طول مبکشه گفتم بعد مرخصی میزنم  ای"
+      },
+      {
+        "date": "2026-11-28",
+        "content": "برنامه مرخص-ی و دور -کاری\n\n**دورکار  شنبه 7 آذر\nمرخصی یک شنبه 8 آذر**"
       }
     ]
   }
